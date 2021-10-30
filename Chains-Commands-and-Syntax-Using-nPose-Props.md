@@ -13,7 +13,7 @@ The syntax is as follows:
 * `CHAINS_ADD|sender_ID~target_ID[~sender_ID~target_ID[~sender_ID~target_ID[~etc...]]]`    
 This will map all listed senders to their intended target using the ID's (description field of each sender prim to it's intended target prim. The sender is always listed first in a pair, followed by the target. Multiple pairs are allowed such that only one line can be used for multiple chains.
 
-[TOP](Chains-Using-nPose-Props)
+[TOP](Chains-Commands-and-Syntax-Using-nPose-Props)
 
 ### CHAINS_CONFIG
 The syntax is as follows:
@@ -34,7 +34,7 @@ The initial default parameters in the script.  These are set upon script reset o
 - `life=`particle life time as float in seconds (default value: 1.0)
 - `color=` a vector which contains the `<red, green, blue>` of float values (0.0 to 1.0) (default values: 1.0)
 
-[TOP](Chains-Using-nPose-Props)
+[TOP](Chains-Commands-and-Syntax-Using-nPose-Props)
 
 ### CHAINS_REMOVE
 The syntax is as follows:
@@ -42,4 +42,4 @@ The syntax is as follows:
 * `CHAINS_REMOVE|sender_ID[~sender_ID[~sender_ID[~etc...]]]`    
 This will stop the chain for each sender_ID listed.
 
-[TOP](Chains-Using-nPose-Props)
+[TOP](Chains-Commands-and-Syntax-Using-nPose-Props)
