@@ -2,4 +2,4 @@
 
 [[nPose Wiki Home|home]]
 
-  * [[Chains Using nPose Props]]
+  * [[Chains Commands and Syntax Using nPose Props]]
