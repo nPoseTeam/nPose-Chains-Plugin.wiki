@@ -5,9 +5,9 @@ The chains are particles emitted from one prim (sender) and sent to another prim
 Commands available:
  *  CHAINS_ADD
  *  CHAINS_CONFIG
-   *  clear
-   *  The `sender` ID to apply a set of parameters
-   *  wildcard `*` to change all chains to a different set of parameters (the look of the chains)
+>    *  clear
+>    *  The `sender` ID to apply a set of parameters
+>    *  wildcard `*` to change all chains to a different set of parameters (the look of the chains)
  *  CHAINS_REMOVE
 
 The initial default parameters in the script.  These are set upon script reset:
