@@ -11,7 +11,9 @@ Commands available:
 The syntax is as follows:
 
 * `CHAINS_ADD|sender_ID~target_ID[~sender_ID~target_ID[~sender_ID~target_ID[~etc...]]]`    
-This will map all listed senders to their intended target using the ID's (description field of each sender prim to it's intended target prim. The sender is always listed first in a pair, followed by the target. Multiple pairs are allowed such that only one line can be used for multiple chains.
+This will map all listed senders to their intended target using the ID's of each sender prim to it's intended target prim. The sender is always listed first in a pair, followed by the target. Multiple pairs are allowed such that only one line can be used for multiple chains.
+
+When chain props are rezzed, this script will automatically scan through each linked prim looking for ID's from the description field of prims intended to be senders and target prims in each of their scope.
 
 [TOP](Chains-Commands-and-Syntax-Using-nPose-Props)
 
