@@ -5,8 +5,9 @@ The chains are particles emitted from one prim (sender) and sent to another prim
 Commands available:
  *  CHAINS_ADD
  *  CHAINS_CONFIG
-   *  change_defaults
    *  clear
+   *  The `sender` ID to apply a set of parameters
+   *  wildcard `*` to change all chains to a different set of parameters (the look of the chains)
  *  CHAINS_REMOVE
 
 The initial default parameters in the script.  These are set upon script reset:
@@ -21,4 +22,4 @@ CHANGE THE DEFAULT VALUES WITH COMMAND
 The nPose Chains Plugin allows us to change some or all of the initial default parameters via command in a notecard.
 
 Syntax:   
-`CHAINS_CONFIG|sender=rightwrist~texture=rope~xsize=0.05~ysize=0.05~gravity=1~color=<0.0, 0.0, 1.0>~life=2.5`
+`CHAINS_CONFIG|sender=rcuff~texture=rope~xsize=0.05~ysize=0.05~gravity=1~color=<0.0, 0.0, 1.0>~life=2.5`
