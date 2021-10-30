@@ -1,12 +1,12 @@
 Overview
 
-The chains are particles emitted from one prim (sender) and sent to another prim (target).  Each prim has one emitter property and thus can only send out one particle stream. However each prim can receive as many particle streams as there are prim properties to send streams.  In other words, multiple senders can send their particles to the same receiver.
+The chains are particles emitted from one prim (sender) and sent to another prim (target).  Each prim has one emitter property and thus can only send out one particle stream. However each prim can receive as many particle streams as there are prim properties to send streams.  In other words, multiple senders can send their particles to the same receiver.  Also this means a single prim can be a sender as well as a target.
 
 Commands available:
  *  [CHAINS_ADD](#chains_add)
  *  [CHAINS_CONFIG](#chains_config)
 >    *  clear
->    *  The `sender` ID to apply a set of parameters
+>    *  The `sender_ID` to apply a set of parameters
 >    *  wildcard `*` to change all chains to a different set of parameters (the look of the chains)
  *  [CHAINS_REMOVE](#chains_remove)
 
