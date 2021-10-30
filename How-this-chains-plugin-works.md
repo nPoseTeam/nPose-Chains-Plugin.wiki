@@ -15,12 +15,10 @@ The initial default parameters in the script.  These are set upon script reset:
 - `ysize=`particle Y size as float (0.03125 to 4.0) (default value: 0.07)
 - `gravity=`particle gravity as float (default value: 0.03)
 - `life=`particle life time as float in seconds (default value: 1.0)
-- `red=` red part of the particle color as float (0 to 1) (default value: 1.0)
-- `green=` green part of the particle color as float (0 to 1) (default value: 1.0)
-- `blue=` blue part of the particle color as float (0 to 1) (default value: 1.0)
+- `color=` a vector which contains the `<red, green, blue>` components in lsl format
 
 CHANGE THE DEFAULT VALUES WITH COMMAND
 The nPose Chains Plugin allows us to change some or all of the initial default parameters via command in a notecard.
 
 Syntax:   
-`CHAINS_CONFIG|sender=rightwrist~texture=rope~xsize=0.05~ysize=0.05~gravity=1~red=0.0~green=0.0~blue=1.0~life=2.5`
+`CHAINS_CONFIG|sender=rightwrist~texture=rope~xsize=0.05~ysize=0.05~gravity=1~color=<0.0, 0.0, 1.0>~life=2.5`
