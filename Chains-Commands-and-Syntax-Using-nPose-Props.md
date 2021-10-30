@@ -5,15 +5,12 @@ The chains are particles emitted from one prim (sender) and sent to another prim
 Commands available:
  *  [CHAINS_ADD](#chains_add)
  *  [CHAINS_CONFIG](#chains_config)
->    *  clear
->    *  The `sender_ID` to apply a set of parameters
->    *  The wildcard `*` can be used to change all chains to the same different set of parameters (the look of the chains)
  *  [CHAINS_REMOVE](#chains_remove)
 
 ### CHAINS_ADD
 The syntax is as follows:
 
-* `CHAINS_ADD|sender_ID~target_ID[~sender_ID~target_ID[~sender_ID~target_ID[~etc...]]]`
+* `CHAINS_ADD|sender_ID~target_ID[~sender_ID~target_ID[~sender_ID~target_ID[~etc...]]]`    
 This will map all listed senders to their intended target using the ID's (description field of each sender prim to it's intended target prim. The sender is always listed first in a pair, followed by the target. Multiple pairs are allowed such that only one line can be used for multiple chains.
 
 [TOP](Chains-Using-nPose-Props)
@@ -21,11 +18,11 @@ This will map all listed senders to their intended target using the ID's (descri
 ### CHAINS_CONFIG
 The syntax is as follows:
 
-* `CHAINS_CONFIG|sender=*[~config_param=value[~config_param=value[~etc...]]]`
+* `CHAINS_CONFIG|sender=*[~config_param=value[~config_param=value[~etc...]]]`    
 This will change params for all senders with one command (all chains).
-* `CHAINS_CONFIG|sender=sender_ID[~config_param=value[~config_param=value[~etc...]]]`
+* `CHAINS_CONFIG|sender=sender_ID[~config_param=value[~config_param=value[~etc...]]]`    
 This will change params for a single sender (one chains).
-* `CHAINS_CONFIG|sender=clear[~config_param=value[~config_param=value[~etc...]]]`
+* `CHAINS_CONFIG|sender=clear[~config_param=value[~config_param=value[~etc...]]]`    
 This will reset all params back to the default params.
 
 
@@ -42,7 +39,7 @@ The initial default parameters in the script.  These are set upon script reset o
 ### CHAINS_REMOVE
 The syntax is as follows:
 
-* `CHAINS_REMOVE|sender_ID[~sender_ID[~sender_ID[~etc...]]]`
+* `CHAINS_REMOVE|sender_ID[~sender_ID[~sender_ID[~etc...]]]`    
 This will stop the chain for each sender_ID listed.
 
 [TOP](Chains-Using-nPose-Props)
