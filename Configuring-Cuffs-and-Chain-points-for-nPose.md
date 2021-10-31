@@ -10,5 +10,5 @@ How are these ID's used by nPose?  Most cuffs will have multiple chain points to
 **(NOTE: This is different from most every currently existing cuffs in Second Life.  This has been done because some chain-points are single prim builds, thus the name of the single prim may not fit ID's from the LM/LG standards.  nPose reserves the name of the prim and uses the description field for this reason.)**
 
 ### Setting up Cuff
-This is best shown in a youtube video.  The link is for this 7.5 minute video is here: 
+This is best shown in a youtube video.  The link is for this 7.5 minute video is here: https://youtu.be/9L2tqQ88Mos 
 
