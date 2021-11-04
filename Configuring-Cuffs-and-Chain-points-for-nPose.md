@@ -9,6 +9,21 @@ How are these ID's used by nPose?  Most cuffs will have multiple chain points to
 
 **(NOTE: This is different from most every currently existing cuffs in Second Life.  This has been done because some chain-points are single prim builds, thus the name of the single prim may not fit ID's from the LM/LG standards.  nPose reserves the name of the prim and uses the description field for this reason.)**
 
-### Setting up Cuff
-This is best shown in a youtube video.  The link is for this 7.5 minute video is here: https://youtu.be/9L2tqQ88Mos 
+### Setting up Chain-points
+This is best shown in a youtube video.  The link is for this 7.5 minute video is here:  
+
+### Setting up nPose cards to run the chains
+This one is best suited for text documentation as it'll be easier to copy the actual card lines from here and to paste into your build.
+
+We have three basic functions to work with chains (stop, start, and also configure).  First let me stipulate that the sender prim is key to everything we do.  The particle emitter of the sender prim is what draws any chain and the sender prim needs to be configured such that the emitter in that sender prim has the information it needs.  And the sender prim needs to know if particles need to be stopped (the sender starts the particles and as well, the sender stops the particles).
+
+## CHAINS_ADD
+As seen here to see the syntax as to how this command should be handled:  [CHAINS_ADD](Chains-Commands-and-Syntax-Using-nPose-Props#chains_add).  Here is an example of a nPose card to handle adding chains:
+
+1)  Be sure to rez all the cuffs and chain-point rings that will be needed.  I'll not cover this here as rezzing props are covered in many places.
+2)  Issue the tempattach commands for each of the cuffs.  I'll also not cover the tempattach commands as this is also covered in many places.
+3)  Issue the command to draw all the chains. Write the following line in your nPose card:
+PROP_DO|*|1||CHAINS_ADD|rcuff~urring~lcuff~ulring ... and so on.
+
+In this case two chains will be drawn.  The sender is listed first for each of the pairs and the target is always listed second in each of the pairs.  Thus rcuff and lcuff are the two sender ID's which will point to the prims to send the chains, urring and ulring are the target rings for our chains (the ending points of the particles).  Please note that the two target ID's are made up and supported by this nPose plugin.  Also note that the use of PROP_DO is required because the cuffs and the rings are props. 
 
