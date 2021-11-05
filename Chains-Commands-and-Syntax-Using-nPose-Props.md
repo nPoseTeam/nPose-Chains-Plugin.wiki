@@ -1,6 +1,6 @@
 Overview
 
-The chains are particles emitted from one prim (sender) and sent to another prim (target).  Each prim has one emitter property and thus can only send out one particle stream. However each prim can receive as many particle streams as there are prim properties to send streams.  In other words, multiple senders can send their particles to the same receiver.  Also this means a single prim can be a sender as well as a target.
+The chains are particles emitted from one prim (sender) and sent to another prim (target).  Each prim has one emitter property and thus can only send out one particle stream. However each prim can receive as many particle streams as there are senders to send particles.  In other words, multiple senders can send their particles to the same target.  Also this means a single prim can be a sender as well as a target.
 
 Commands available:
  *  [CHAINS_ADD](#chains_add)
@@ -22,11 +22,13 @@ When chain props are rezzed, this script will automatically scan through each li
 The syntax is as follows:
 
 * `CHAINS_CONFIG|sender=*[~config_param=value[~config_param=value[~etc...]]]`    
-This will change params for all senders with one command (all chains).
+This will change parameters for all senders with one command (all chains).
+
 * `CHAINS_CONFIG|sender=sender_ID[~config_param=value[~config_param=value[~etc...]]]`    
-This will change params for a single sender (one chains).
+This will change parameters for a single sender (one chains).
+
 * `CHAINS_CONFIG|sender=clear[~config_param=value[~config_param=value[~etc...]]]`    
-This will reset all params back to the default params.
+This will reset all parameters back to the default parameters .
 
 
 The initial default parameters in the script.  These are set upon script reset or clear command:
