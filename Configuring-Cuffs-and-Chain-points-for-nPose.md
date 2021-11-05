@@ -23,7 +23,7 @@ As seen here to see the syntax as to how this command should be handled:  [CHAIN
 1)  Be sure to rez all the cuffs and chain-point rings that will be needed.  I'll not cover this here as rezzing props are covered in many places.
 2)  Issue the tempattach commands for each of the cuffs.  I'll also not cover the tempattach commands as this is also covered in many places.
 3)  Issue the command to draw all the chains. Write the following line in your nPose card:    
-`PROP_DO|*|1||CHAINS_ADD|rcuff~urring~lcuff~ulring` ... and so on.
+`CHAINS_ADD|rcuff~urring~lcuff~ulring` ... and so on.
 
 In this case two chains will be drawn.  The sender is listed first for each of the pairs and the target is always listed second in each of the pairs.  Thus rcuff and lcuff are the two sender ID's which will point to the prims to send the chains, urring and ulring are the target rings for our chains (the ending points of the particles).  Please note that the two target ID's are made up and supported by this nPose plugin.  Also note that the use of PROP_DO is required because the cuffs and the rings are props. 
 
