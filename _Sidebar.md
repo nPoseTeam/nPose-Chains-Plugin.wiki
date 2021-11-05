@@ -3,4 +3,4 @@
 [[nPose Wiki Home|home]]
 
   * [[Chains Commands and Syntax Using nPose Props]]
-  * [[Configuring Cuffs and Chain points for nPose]]
+  * [[Configuring Cuffs, Chain points, and Cards for nPose]]
