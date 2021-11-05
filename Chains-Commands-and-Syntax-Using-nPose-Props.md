@@ -4,7 +4,7 @@ The chains are particles emitted from one prim (sender) and sent to another prim
 
 Requirements:
  *  Chain Point ID's must be in the Description field, not in the Name field.
- *  [nPose Chains Chat Relay](https://github.com/nPoseTeam/nPose-Chains-Plugin/blob/main/nPose%20Chains%20Chat%20Relay) must be placed into a linked prim of the nPose build (not the root with all other nPose scripts).
+ *  [nPose Chains Chat Relay](https://github.com/nPoseTeam/nPose-Chains-Plugin/blob/main/nPose%20Chains%20Chat%20Relay) _**MUST**_ be placed into a linked prim of the nPose build (separate from the root which has all other nPose scripts).
  *  Each Chain Point linked set must contain one copy of [nPose Chains Plugin](https://github.com/nPoseTeam/nPose-Chains-Plugin/blob/V0.99/nPose%20Chains%20Plugin.lslp) script.    
 
 
