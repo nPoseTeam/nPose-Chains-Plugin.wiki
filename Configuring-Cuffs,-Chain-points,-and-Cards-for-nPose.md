@@ -30,6 +30,7 @@ In this case two chains will be drawn.  The sender is listed first for each of t
 ## CHAINS_REMOVE
 This command was added to create a break in the chains for things such as a change in the pose which would create the need for moving chains to a different chain point.  It doesn't need to be used but can make such changes look better.  Find the syntax here:  [CHAINS_REMOVE](Chains-Commands-and-Syntax-Using-nPose-Props#chains_remove).    
 
+## AN EXAMPLE nPose CARD CONTENTS
 To bring all this together, a typical nPose card might contain the following:    
 `CHAINS_REMOVE|rcuff~lcuff~rlcuff~llcuff~rightwrist|%1.KEY%`    
 
