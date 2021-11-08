@@ -27,3 +27,23 @@ As seen here to see the syntax as to how this command should be handled:  [CHAIN
 
 In this case two chains will be drawn.  The sender is listed first for each of the pairs and the target is always listed second in each of the pairs.  Thus rcuff and lcuff are the two sender ID's which will point to the prims to send the chains, urring and ulring are the target rings for our chains (the ending points of the particles).  Please note that the two target ID's are made up and supported by this nPose plugin.  Also note that the use of PROP_DO is required because the cuffs and the rings are props. 
 
+## CHAINS_REMOVE
+This command was added to create a break in the chains for things such as a change in the pose which would create the need for moving chains to a different chain point.  It doesn't need to be used but can make such changes look better.  Find the syntax here:  [CHAINS_REMOVE](Chains-Commands-and-Syntax-Using-nPose-Props#chains_remove).    
+
+To bring all this together, a typical nPose card might contain the following:    
+`CHAINS_REMOVE|rcuff~lcuff~rlcuff~llcuff~rightwrist|%1.KEY%`    
+
+`CHAINS_CONFIG|sender=*~texture=245ea72d-bc79-fee3-a802-8e73c0f09473~xsize=0.1~ysize=0.1~gravity=6.0~life=2.0|%1.KEY%`
+`CHAINS_CONFIG|sender=rightwrist~color=<1.0, 0.0, 0.0>|%1.KEY%`
+`CHAINS_CONFIG|sender=rcuff~color=<0.0, 0.0, 1.0>|%1.KEY%`
+`CHAINS_CONFIG|sender=lcuff~color=<1.0, 1.0, 0.0>|%1.KEY%`
+`CHAINS_CONFIG|sender=llcuff~color=<1.0, 0.0, 1.0>|%1.KEY%`
+`CHAINS_CONFIG|sender=rlcuff~color=<1.0, 1.0, 1.0>|%1.KEY%`    
+
+`CHAINS_ADD|rcuff~Ring_RW~lcuff~Ring_LW~rlcuff~Ring_RL~llcuff~Ring_LL~rightwrist~leftwrist|%1.KEY%`    
+
+In this example the first thing done is to remove any existing chains.     
+Next a config command is done to set some things that are desired to be common to all chains.     
+The next 5 lines are used to set a different color for each of the 5 chains.     
+And to finish, the line to re-draw the 5 chains.
+
