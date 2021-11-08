@@ -16,7 +16,9 @@ Commands available:
 ### CHAINS_ADD
 The syntax is as follows:
 
-* `CHAINS_ADD|sender_ID~target_ID[~sender_ID~target_ID[~sender_ID~target_ID[~etc...]]]`    
+* `CHAINS_ADD|sender_ID~target_ID[~sender_ID~target_ID[~sender_ID~target_ID[~etc...]]]|%1.KEY%`    
+
+NOTE: The `|%1.KEY%` allows the scripts to chat directly with the AV in seat 1, rather than broadcast this command out in public and targeting every device in whisper range (10 meters).  This stops chains from being drawn to/from LM/LG devices that can hear the commands.  It also requires that AV is seated on the nPose build.    
 
 This will map all listed senders to their intended target using the ID's of each sender prim to it's intended target prim. The sender is always listed first in a pair, followed by the target. Multiple pairs are allowed such that only one line can be used for multiple chains.
 
@@ -27,13 +29,13 @@ When chain props are rezzed, this script will automatically scan through each li
 ### CHAINS_CONFIG
 The syntax is as follows:
 
-* `CHAINS_CONFIG|sender=*[~config_param=value[~config_param=value[~etc...]]]`    
+* `CHAINS_CONFIG|sender=*[~config_param=value[~config_param=value[~etc...]]]|%1.KEY%`    
 This will change parameters for all senders with one command (all chains).
 
-* `CHAINS_CONFIG|sender=sender_ID[~config_param=value[~config_param=value[~etc...]]]`    
+* `CHAINS_CONFIG|sender=sender_ID[~config_param=value[~config_param=value[~etc...]]]|%1.KEY%`    
 This will change parameters for a single sender (one chains).
 
-* `CHAINS_CONFIG|sender=clear[~config_param=value[~config_param=value[~etc...]]]`    
+* `CHAINS_CONFIG|sender=clear[~config_param=value[~config_param=value[~etc...]]]|%1.KEY%`    
 This will reset all parameters back to the default parameters .
 
 
@@ -50,7 +52,7 @@ The initial default parameters in the script.  These are set upon script reset o
 ### CHAINS_REMOVE
 The syntax is as follows:
 
-* `CHAINS_REMOVE|sender_ID[~sender_ID[~sender_ID[~etc...]]]`    
+* `CHAINS_REMOVE|sender_ID[~sender_ID[~sender_ID[~etc...]]]|%1.KEY%`    
 This will stop the chain for each sender_ID listed.
 
 [TOP](Chains-Commands-and-Syntax-Using-nPose-Props)
