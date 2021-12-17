@@ -13,7 +13,9 @@ How are these ID's used by nPose?  Most cuffs will have multiple chain points to
 This is best shown in a youtube video.  The link is for this video is here:  https://www.youtube.com/watch?v=prbNQuUkHDk
 
 ### Setting up nPose cards to run the chains
-This one is best suited for text documentation as it'll be easier to copy the actual card lines from here and to paste into your build.
+Video covering a practical application of chains: https://www.youtube.com/watch?v=zYdVR5II5eE    
+
+This one is best suited for text documentation as it'll be easier to copy the actual card lines from here and to paste into your build.    
 
 We have three basic functions to work with chains (stop, start, and also configure).  First let me stipulate that the sender prim is key to everything we do.  The particle emitter of the sender prim is what draws any chain and the sender prim needs to be configured such that the emitter in that sender prim has the information it needs.  And the sender prim needs to know if particles need to be stopped (the sender starts the particles and as well, the sender stops the particles).
 
