@@ -13,7 +13,7 @@ How are these ID's used by nPose?  Most cuffs will have multiple chain points to
 This is best shown in a youtube video.  The link is for this video is here:  https://www.youtube.com/watch?v=prbNQuUkHDk
 
 ### Setting up nPose cards to run the chains
-Video covering a practical application of chains: https://www.youtube.com/watch?v=zYdVR5II5eE    
+Video covering a practical application of chains: https://youtu.be/bOYu9BWlGBo     
 
 This one is best suited for text documentation as it'll be easier to copy the actual card lines from here and to paste into your build.    
 
