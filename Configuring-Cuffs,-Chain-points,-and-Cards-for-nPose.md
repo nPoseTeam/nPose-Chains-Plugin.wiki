@@ -17,7 +17,12 @@ Video covering a practical application of chains: https://www.youtube.com/watch?
 
 This one is best suited for text documentation as it'll be easier to copy the actual card lines from here and to paste into your build.    
 
-We have three basic functions to work with chains (stop, start, and also configure).  First let me stipulate that the sender prim is key to everything we do.  The particle emitter of the sender prim is what draws any chain and the sender prim needs to be configured such that the emitter in that sender prim has the information it needs.  And the sender prim needs to know if particles need to be stopped (the sender starts the particles and as well, the sender stops the particles).
+We have three basic functions to work with chains (stop, start, and also configure).  First let me stipulate that the sender prim is key to everything we do.  The particle emitter of the sender prim is what draws any chain and the sender prim needs to be configured such that the emitter in that sender prim has the information it needs.  And the sender prim needs to know if particles need to be stopped (the sender starts the particles and as well, the sender stops the particles).    
+
+NOTE:  _Always add three `PLUGINCOMMAND` lines in the .init card so that the commands below can be used in SET cards:    
+`PLUGINCOMMAND|CHAINS_ADD|2732`    
+`PLUGINCOMMAND|CHAINS_REMOVE|2733`    
+`PLUGINCOMMAND|CHAINS_CONFIG|2734`_    
 
 ## CHAINS_ADD
 As seen here to see the syntax as to how this command should be handled:  [CHAINS_ADD](Chains-Commands-and-Syntax-Using-nPose-Props#chains_add).  Here is an example of a nPose card to handle adding chains:
