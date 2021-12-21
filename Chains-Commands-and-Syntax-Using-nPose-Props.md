@@ -13,6 +13,11 @@ Commands available:
  *  [CHAINS_CONFIG](#chains_config)
  *  [CHAINS_REMOVE](#chains_remove)
 
+NOTE:  _Always add three `PLUGINCOMMAND` lines in the .init card so that the above commands can be used in SET cards:    
+`PLUGINCOMMAND|CHAINS_ADD|2732`    
+`PLUGINCOMMAND|CHAINS_REMOVE|2733`    
+`PLUGINCOMMAND|CHAINS_CONFIG|2734`_    
+
 ### CHAINS_ADD
 The syntax is as follows:
 
